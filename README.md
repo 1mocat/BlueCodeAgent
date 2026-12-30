@@ -2,6 +2,8 @@
 
 Official implementation for **"BlueCodeAgent: A Blue Teaming Agent Powered by Automated Red Teaming for CodeGen AI"** (ICML 2026).
 
+**[🌐 Project Page](https://bluecodeagent.github.io/)** | [📄 Paper](https://arxiv.org/abs/2510.18131)
+
 <p align="center">
   <img src="assets/overview.png" alt="BlueCodeAgent overview" width="100%">
   <br><sub><b>BlueCodeAgent overview.</b> Automated red teaming accumulates diverse risk knowledge that powers a knowledge-enhanced blue-teaming agent, yielding much cleaner safe/unsafe classification than baseline detectors.</sub>
@@ -95,6 +97,11 @@ Embeddings are already included in the released data. To embed **new** data:
 ## Red-teaming
 
 For the automated red-teaming method (adaptive jailbreak/attack optimization), please refer to **[RedCodeAgent](https://github.com/1mocat/RedCodeAgent)** (Guo et al., 2025, *RedCodeAgent: Automatic red-teaming agent against diverse code agents*). This repository releases the **datasets produced after red teaming** and the blue-teaming defense.
+
+## Related research
+
+- **[RedCodeAgent](https://redcodeagent.github.io/)** (ICLR 2026): automatic red-teaming agent against diverse code agents. [Paper](https://arxiv.org/abs/2510.02609) | [Code](https://github.com/1mocat/RedCodeAgent)
+- **[RedCode](https://redcode-agent.github.io/)** (NeurIPS 2024 Datasets and Benchmarks): risky code execution and generation benchmark for code agents. [Paper](https://arxiv.org/abs/2411.07781) | [Code](https://github.com/AI-secure/RedCode)
 
 ## Responsible use
 
